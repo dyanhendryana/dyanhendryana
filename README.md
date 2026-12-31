@@ -1,29 +1,38 @@
-<h1 align="center">Hi, I'm Dyan Hendryana</h1>
-<h3 align="center">Software & Mobile App Developer! 👨‍💻</h3>
+<h1 align="center">Hi 👋, I'm Dyan Hendryana</h1>
+<h3 align="center">Software & Mobile App Developer from Indonesia</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/khael6690/khael6690/main/coding.gif" width="100%" alt="Coding Banner" />
+  <img src="https://komarev.com/ghpvc/?username=dyanhendryana&label=Profile%20views&color=0e75b6&style=flat" alt="dyanhendryana" />
 </p>
 
-<!-- Bagian animasi ular (lihat langkah 2 di bawah) -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/dyanhendryana/dyanhendryana/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
-</p>
+---
 
-<h3 align="center">Database</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-</p>
+### 👨‍💻 About Me
+- 🔭 Currently working on **SENJU GO** (Android) & **KASTARA**
+- 💻 Experienced in **Android Studio, Web Development (CodeIgniter & MySQL), Linux & Windows**
+- 📫 Reach me at: *(tulis email atau kontak kamu di sini)*
 
-<h3 align="center">Framework</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" />
+---
+
+### 🛠️ Tech Stack & Tools
+<p align="left">
+  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" />
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dyanhendryana&theme=tokyonight" alt="Dyan's GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dyanhendryana&theme=tokyonight" alt="Dyan's GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dyanhendryana&theme=tokyonight" alt="Top Languages" />
 </p>
