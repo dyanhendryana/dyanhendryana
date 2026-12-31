@@ -11,7 +11,7 @@
 
 ### 👨‍💻 About Me
 - 🔭 Currently working on **SENJU GO** (Android) & **KASTARA**
-- 💻 Experienced in **Android Studio, Web Development (CodeIgniter & MySQL), Linux & Windows**
+- 💻 Experienced in **Android Studio, Web Development (CodeIgniter, Laravel & MySQL), Linux & Windows**
 - 📫 Reach me at: *(tulis email atau kontak kamu di sini)*
 
 <!-- Bagian animasi ular (lihat langkah 2 di bawah) -->
