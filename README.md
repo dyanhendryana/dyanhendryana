@@ -18,6 +18,11 @@
 </p>
 
 ---
+<h3 align="center">Database</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+</p>
 
 ### 🛠️ Tech Stack & Tools
 <p align="left">
