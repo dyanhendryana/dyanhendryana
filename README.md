@@ -12,6 +12,11 @@
 - 💻 Experienced in **Android Studio, Web Development (CodeIgniter & MySQL), Linux & Windows**
 - 📫 Reach me at: *(tulis email atau kontak kamu di sini)*
 
+<!-- Bagian animasi ular (lihat langkah 2 di bawah) -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dyanhendryana/dyanhendryana/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+</p>
+
 ---
 
 ### 🛠️ Tech Stack & Tools
